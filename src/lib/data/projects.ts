@@ -37,7 +37,7 @@ export const projects: Project[] = [
     org: "ESGpedia — City Developments Limited (CDL)",
     category: "Cloud & Automation",
     problem:
-      "Onboarding enterprise client City Developments Limited (CDL) required migrating large datasets manually from the client's SFTP server, which was slow and error-prone.",
+      "Onboarding enterprise client City Developments Limited (CDL) required migrating large datasets from the client's SFTP server by manually running Python scripts, which was slow and error-prone.",
     solution:
       "Led the backend implementation of an automated data ingestion pipeline from the client's SFTP server to AWS S3, paired with Python automation scripts to validate, transform, and migrate the datasets.",
     impact:
@@ -46,6 +46,7 @@ export const projects: Project[] = [
     lessons:
       "Automation pays off most where manual processes are repeated across large enterprise clients — validation and error handling matter as much as the transfer itself.",
     hasDiagramPlaceholder: true,
+    url: "https://github.com/Dherp26/Python-Migration-Script",
   },
   {
     slug: "multi-cloud-deployments",
@@ -78,21 +79,6 @@ export const projects: Project[] = [
     lessons:
       "Security remediation is most sustainable when paired with regression tests — otherwise fixes tend to regress silently.",
     hasDiagramPlaceholder: true,
-  },
-  {
-    slug: "portfolio-site",
-    title: "This Portfolio",
-    category: "Personal",
-    problem:
-      "Needed a fast, accessible, recruiter-friendly way to present backend engineering experience without relying on a static PDF.",
-    solution:
-      "Built with Next.js 15, TypeScript, Tailwind CSS, and shadcn/ui — statically generated, dark/light mode, and structured data (JSON-LD) for search engines.",
-    impact:
-      "A single, up-to-date source of truth for experience and projects that's easy to share and keep current.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Framer Motion"],
-    lessons:
-      "Constraining a design system early (a handful of color tokens, one type scale) makes every section faster to build and keeps the site coherent.",
-    url: "https://github.com/Dherp26",
   },
   {
     slug: "student-service-platform",

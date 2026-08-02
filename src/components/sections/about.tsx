@@ -26,7 +26,7 @@ export function About() {
             <div className="mt-6 space-y-4 text-base leading-relaxed text-muted-foreground">
               <p>
                 I build with Java, Spring Boot, Python, AWS, REST APIs,
-                Microservices, and cloud-native technologies — focused on
+                Microservices, and cloud-native technologies, focused on
                 scalable systems, automation pipelines, cloud infrastructure,
                 enterprise integrations, and data migration solutions for
                 large organizations.

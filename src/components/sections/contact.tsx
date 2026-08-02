@@ -15,7 +15,7 @@ export function Contact() {
               Let&apos;s build something great together.
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-primary-foreground/80">
-              Open to backend engineering roles — remote, hybrid, or
+              Open to backend engineering roles: remote, hybrid, or
               relocation, with visa sponsorship where needed.
             </p>
 
